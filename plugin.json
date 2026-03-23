@@ -1,0 +1,23 @@
+{
+  "slug": "Scatter",
+  "name": "Scatter",
+  "version": "2.0.0",
+  "license": "proprietary",
+  "brand": "Vonk",
+  "author": "Grant Pieterse",
+  "authorEmail": "grant@grantpieterse.com",
+  "authorUrl": "https://vonk.grantpieterse.com",
+  "pluginUrl": "",
+  "manualUrl": "",
+  "sourceUrl": "https://github.com/grant-pie/scatter",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "Scatter",
+      "name": "Scatter",
+      "description": "Polyphonic gate burst generator — turns a trigger into a randomised cluster of gates synced to an external clock",
+      "tags": ["Random", "Clock modulator", "Polyphonic"]
+    }
+  ]
+}
